@@ -1,0 +1,11 @@
+{
+  "files.exclude": {
+    "**/.pyc": {"when": "$(basename).py"},
+    "**/__pycache": true,
+    "**/.hg": true,
+    "**/*.pytest_cache": true,
+    
+  }
+}
+
+//retirar arquivis precompilados e os de pytest(testes unitários)
